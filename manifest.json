@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sequence": 53,
-  "generatedAt": "2026-11-22T11:51:02Z",
+  "sequence": 54,
+  "generatedAt": "2026-12-24T12:22:34Z",
   "launcher": {
     "version": "1.5.4",
     "kind": "zip",
@@ -548,11 +548,33 @@
       "logoUrls": [],
       "poster": "https://raw.githubusercontent.com/raassassin29/Assassin-hub/main/assets/ezassassin/poster.jpg?v=cab91249d4",
       "posterUrls": [],
-      "version": "1.0.0",
-      "size": 50092105,
-      "publishedAt": "2026-11-01",
+      "version": "2.1.0",
+      "size": 91074923,
+      "publishedAt": "2026-12-24",
       "patchNotes": "اولین انتشار\nارائه مرورگر چندسشنی برای مدیریت راحت‌تر چند حساب کاربری",
       "history": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-24",
+          "deprecated": false,
+          "download": {
+            "urls": [
+              "https://github.com/raassassin29/Assassin-hub/releases/download/ezassassin-v2.1.0/EzAssassin.zip"
+            ],
+            "sha256": "ee435be0fdf42d6ca752a5b022e5b367dd32f5b704cf065f4678608c6c2e4de6",
+            "size": 91074923,
+            "fileName": "EzAssassin.zip",
+            "parts": [],
+            "isMultiPart": false
+          },
+          "install": {
+            "type": "archive",
+            "entry": "EzAssassin.exe",
+            "steps": [],
+            "uninstallSteps": []
+          },
+          "canRollback": true
+        },
         {
           "version": "1.0.0",
           "date": "2026-11-01",
@@ -579,10 +601,10 @@
       ],
       "download": {
         "urls": [
-          "https://github.com/raassassin29/Assassin-hub/releases/download/ezassassin-v1.0.0/EzAssassin.zip"
+          "https://github.com/raassassin29/Assassin-hub/releases/download/ezassassin-v2.1.0/EzAssassin.zip"
         ],
-        "sha256": "224901f0ef6f291d54c7c442c56127d7a33010bb99bbfc03ec2dc6fd585b2c79",
-        "size": 50092105,
+        "sha256": "ee435be0fdf42d6ca752a5b022e5b367dd32f5b704cf065f4678608c6c2e4de6",
+        "size": 91074923,
         "fileName": "EzAssassin.zip",
         "parts": [],
         "isMultiPart": false
