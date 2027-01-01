@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sequence": 55,
-  "generatedAt": "2027-01-01T22:45:31Z",
+  "sequence": 56,
+  "generatedAt": "2027-01-01T22:46:42Z",
   "launcher": {
     "version": "1.5.4",
     "kind": "zip",
@@ -1079,7 +1079,7 @@
       "name": "Assassin Halo",
       "description": "منوی دایره‌ای دور موس برای دسترسی سریع به برنامه‌ها، با دسکتاپی خلوت.",
       "longDescription": "کلید F8 (قابل تغییر) را نگه دارید تا منوی دایره‌ای دور موس باز شود، روی دسته بروید و برنامه را انتخاب کنید.\r\n• دسته‌های دلخواه با قابلیت تغییر نام و جابه‌جایی\r\n• افزودن برنامه با کشیدن و رها کردن یا راست‌کلیک\r\n• تنظیم ستون، اندازه آیکون و نام‌ها برای هر دسته\r\n• مرتب‌سازی بر اساس نام، رنگ، نوع یا میزان استفاده\r\n• گزینه اجرا همراه ویندوز و غیرفعال شدن در برنامه‌های تمام‌صفحه",
-      "logoUrl": "https://raw.githubusercontent.com/raassassin29/Assassin-hub/main/assets/assassin-halo/logo.png?v=f2fe0d60eb",
+      "logoUrl": "https://raw.githubusercontent.com/raassassin29/Assassin-hub/main/assets/assassin-halo/logo.png?v=9ff8e643e7",
       "logoUrls": [],
       "poster": "https://raw.githubusercontent.com/raassassin29/Assassin-hub/main/assets/assassin-halo/poster.jpg?v=50bd17e8de",
       "posterUrls": [],
