@@ -2,5 +2,5 @@
   "v": 1,
   "alg": "ed25519",
   "keyId": "k1",
-  "signature": "1JwvQKhns/2nnBAi9isOIQCfZtR3DucYqV2DCim8HXdjOypMUWqK9Aq3V8z1jaqMFsn9ZYllcX4Rp+kKJeBkBw=="
+  "signature": "1EcDJZn54mOqtIg0OOUWl+WUrEgF1WRkdVxX7YTWYCDBPyle/b9Og+TxOc4+y8Oi59nDYRMoVZDEBm6Mk4WyDg=="
 }
